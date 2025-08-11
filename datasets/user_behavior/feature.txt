@@ -1,0 +1,11 @@
+class=seq,category=user,field=0,size=100001,is_seq=1,slot=10
+class=pv,category=dense_photo,field=1,size=1,only_for_train=1,is_seq=0,slot=10
+class=label,category=dense_photo,field=2,size=1,is_seq=0,slot=10,only_for_train=1
+class=ext_label,category=dense_photo,field=3,size=3,only_for_train=1
+
+#class=UserId,category=user,size=1,is_seq=0,slot=0,only_for_train=1
+#class=UserSeq,category=user,size=4162024,is_seq=1,slot=1
+#class=SeqCate,category=user,size=9439,is_seq=1,slot=2
+#class=ItemID,category=photo,size=4162024,slot=1
+#class=ItemCate,category=photo,size=9439,slot=2
+#class=label,category=dense_photo,size=1,only_for_train=1
